@@ -1,0 +1,1 @@
+#define FELUCCA_VERSION "v1.8.6"
